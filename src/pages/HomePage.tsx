@@ -52,7 +52,7 @@ export default function HomePage() {
                 {/* Header */}
                 <header className="text-center mb-12">
                     <h1 className="text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-pink-400 to-cyan-400 mb-4">
-                        🎬 Movie Mood
+                        🎬 Filmcáchai
                     </h1>
                     <p className="text-gray-400 text-lg max-w-xl mx-auto">
                         Descubre películas perfectas para tu estado de ánimo actual
